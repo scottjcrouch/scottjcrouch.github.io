@@ -269,7 +269,6 @@
   - [[https://www.experimental-history.com/p/science-is-a-strong-link-problem][Science is a Strong-Link Problem]]
   - [[https://www.experimental-history.com/p/on-the-importance-of-staring-directly][On the Importance of Staring Directly into the Sun]]
   - [[https://worksinprogress.co/issue/the-elements-of-scientific-style][The Elements of Scientific Style]]
-  - [[https://andersource.dev/2022/04/19/dk-autocorrelation.html][I can't let go of "The Dunning--Kruger Effect is Autocorrelation" [To this day I'm still unsure whether DK is a genuine /effect/, or merely incidental]​]]
   - [[https://etiennefd.substack.com/p/the-difference-between-science-and][The Difference Between Science and the Humanities Is Reading the Classics]]
   - [[https://aeon.co/essays/why-is-simplicity-so-unreasonably-effective-at-scientific-explanation][Why Simplicity Works]]
   - [[http://johnsalvatier.org/blog/2017/reality-has-a-surprising-amount-of-detail][Reality has a surprising amount of detail]]
@@ -279,7 +278,6 @@
   - [[https://ciechanow.ski/gps/][GPS [how it works]​]]
   - [[https://ciechanow.ski/internal-combustion-engine/][Internal Combustion Engines [how they work]​]]
   - [[https://thebaffler.com/salvos/enter-the-supersensorium-hoel][Enter The Supersensorium [on the purpose of dreams]​]]
-  - [[https://ourworldindata.org/limits-personal-experience][The Limits of our Personal Experience and the Value of Statistics]]
   - [[https://www.youtube.com/watch?v=f8O3XMrC8hg][A Rock Is Trapped Light [yt]​]]
   - math/
     - [[https://www.youtube.com/playlist?list=PLqHnHG5X2PXBVZsf_rvAwGnUgZ-mGdqCy][Math Mornings at Yale [yt]​]]
@@ -300,13 +298,13 @@
     - [[https://www.youtube.com/watch?v=rK3xcRYLWeg][P vs. NP | Complexity Theory Explained Visually [yt]​]]
     - [[https://www.youtube.com/watch?v=PjKlMXhxtTM][Making a Pitch Shifter [yt]​]]
     - [[https://photonlines.substack.com/p/an-intuitive-guide-to-maxwells-equations][An Intuitive Guide to Maxwell's Equations]]
-    - game-theory/
-      - [[https://www.youtube.com/watch?v=tJjCbdOWXgM][Common Knowledge and Hats]]
-      - [[https://www.youtube.com/watch?v=rStL7niR7gs][The Rules for Rulers]]
-      - [[https://www.lesswrong.com/s/ZNNi2uNx9E6iwGKKG][Introduction to Game Theory]]
-      - [[https://slatestarcodex.com/2014/07/30/meditations-on-moloch/][Meditations on Moloch]]
-      - [[https://acoup.blog/2022/03/11/collections-nuclear-deterrence-101/][Nuclear Deterrence 101]]
-      - [[https://www.lesswrong.com/posts/X5RyaEDHNq5qutSHK/anti-social-punishment][Anti-social Punishment]]
+  - game-theory/
+    - [[https://www.youtube.com/watch?v=tJjCbdOWXgM][Common Knowledge and Hats]]
+    - [[https://www.youtube.com/watch?v=rStL7niR7gs][The Rules for Rulers]]
+    - [[https://www.lesswrong.com/s/ZNNi2uNx9E6iwGKKG][Introduction to Game Theory]]
+    - [[https://slatestarcodex.com/2014/07/30/meditations-on-moloch/][Meditations on Moloch]]
+    - [[https://acoup.blog/2022/03/11/collections-nuclear-deterrence-101/][Nuclear Deterrence 101]]
+    - [[https://www.lesswrong.com/posts/X5RyaEDHNq5qutSHK/anti-social-punishment][Anti-social Punishment]]
   - tech/
     - [[https://www.youtube.com/watch?v=y7KWGv_t-MU][Programming Language Ideas That Work And Don't Work [yt]​]]
     - [[https://roughlywritten.substack.com/p/random-thoughts-15-years-into-software][Random Thoughts 15 years into Software Engineering]]
@@ -344,6 +342,7 @@
       - [[https://manishearth.github.io/blog/2017/01/14/stop-ascribing-meaning-to-unicode-code-points/][Let's Stop Ascribing Meaning to Code Points]]
       - [[https://tonsky.me/blog/unicode/][The Absolute Minimum Every Software Developer Must Know About Unicode in 2023]]
       - [[https://github.com/codebox/homoglyph/blob/master/raw_data/chars.txt][A list of homoglyphs [sets of unicode characters that look annoyingly identical]​]]
+  - inference/
     - ai/
       - [[https://blog.domenic.me/chatgpt-simulacrum/][ChatGPT Is Not a Blurry JPEG of the Web.  It's a Simulacrum.]]
       - [[https://dynomight.net/llms/][Historical analogies for LLMs]]
@@ -357,6 +356,10 @@
       - [[https://www.youtube.com/watch?v=wjZofJX0v4M][But what is a GPT? Visual intro to Transformers [yt]​]] ([[https://www.youtube.com/watch?v=eMlx5fFNoYc][part 2]])
       - [[https://www.theintrinsicperspective.com/p/our-overfitted-century][Our Overfitted Century]]
       - [[https://www.glass-bead.org/wp-content/uploads/GB_Site-1_Peli-Grietzer_Eng.pdf][A Theory of Vibe]]
+    - statistics/
+      - [[https://andersource.dev/2022/04/19/dk-autocorrelation.html][I can't let go of "The Dunning--Kruger Effect is Autocorrelation" [To this day I'm still unsure whether DK is a genuine /effect/, or merely incidental]​]]
+      - [[https://ourworldindata.org/limits-personal-experience][The Limits of our Personal Experience and the Value of Statistics]]
+      - [[https://philosophybear.substack.com/p/why-correlational-analysis-is-worst][Why correlational analysis is worst when we need it most]]
 - history/
   - [[https://www.exurbe.com/black-death-covid-and-why-we-keep-telling-the-myth-of-a-renaissance-golden-age-and-bad-middle-ages/][Black Death, COVID, and Why We Keep Telling the Myth of a Renaissance Golden Age and Bad Middle Ages]]
   - [[https://www.exurbe.com/on-progress-and-historical-change/][On Progress and Historical Change]]
