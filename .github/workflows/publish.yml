@@ -10,19 +10,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out
-        uses: actions/checkout@v1
+        uses: actions/checkout@v4
 
-      - name: Install Emacs
-        run: sudo apt install emacs-nox --yes
-
-      - name: Install Graphviz
-        run: sudo apt install graphviz --yes
+      - name: Install Emacs and Graphviz
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends emacs-nox graphviz
 
       - name: Build the site
         run: ./build.sh
 
       - name: Publish generated content to GitHub Pages
-        uses: JamesIves/github-pages-deploy-action@4.1.4
+        uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: gh-pages
           folder: public
